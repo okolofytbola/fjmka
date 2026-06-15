@@ -1,0 +1,16 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "marathon",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.0"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.10.7",
+  "flutterRoot": "file:///C:/flutter_windows_3.38.7-stable/flutter",
+  "flutterVersion": "3.38.7",
+  "pubCache": "file:///C:/Users/Denchik/AppData/Local/Pub/Cache"
+}

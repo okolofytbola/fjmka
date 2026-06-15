@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "marathon"
+  ],
+  "packages": [
+    {
+      "name": "marathon",
+      "version": "1.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}
